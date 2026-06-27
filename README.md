@@ -144,4 +144,4 @@ See [cheatsheet.md](cheatsheet.md) for validator operations, delegation, governa
 
 ---
 
-**Axionis** — [axionis.space](https://axionis.space) · [X](https://x.com/axionishub) · [GitHub](https://github.com/axionis-hub)
+**Axionis** — [axionis.space](https://axionis.space) · [GitHub](https://github.com/axionis-hub)
